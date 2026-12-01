@@ -1,0 +1,7 @@
+{
+  "installer_sha256": "90404d67c67d1fca4d625c1757f0b5db883a13afbd3145d003c0bd8f9d707d98",
+  "source_fingerprint": "6afe042ce8ec92cc0f701f8d6d173362bc059da6add519d51ac3d8151cd7843d",
+  "source_revision": "1ed93ec3926451bf430a0ba9f868f09b0f952d04",
+  "source_visibility": "private",
+  "version": "3.9.2.38"
+}
