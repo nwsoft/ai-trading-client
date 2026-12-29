@@ -1,0 +1,7 @@
+{
+  "installer_sha256": "188280a8666c8290de039d96be37e9a2ef016d52167deae2431ac35fb07695ce",
+  "source_fingerprint": "509c0de183ae3bad31f8d1cf2b2409cbf6e2907c9a7e14e331afeff5ab3d46ca",
+  "source_revision": "bf386bcf3add5f7fb74856afdb3b17e2685d28c3",
+  "source_visibility": "private",
+  "version": "3.9.2.40"
+}
